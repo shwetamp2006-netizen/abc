@@ -1,2 +1,3 @@
 i am Sharanamma
-welcome to github
+welcome to GitHub
+welcome to git 
